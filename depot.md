@@ -12,7 +12,7 @@ Start: 08.10.2026, 10.000,00 EUR Cash. Gebühr 0,3 % pro Trade. Kurse: siehe REA
 | Cash | 2.327,05 EUR |
 | Gehaltene Titel | 7 (aus 9 Kaeufen; Kaufkurswert ohne Gebuehren 7.650,00 EUR) |
 | Gesamtwert zu Einstandskursen | 9.977,05 EUR (2.327,05 Cash + 7.650,00 Kaufkurswert = 10.000,00 minus 22,95 Gebuehren). Marktwert 18.11.17:45: 9.198,01 EUR (Snapshot77), seit Start -8,02%. |
-| Stand | 18.11.2026, Check19:14: Snapshot77 vom17:45:12CET, alle Kurse live. VVSM78,03 weiter unter82,08; offene Pflichtberatung Runde7 fortgesetzt. Verhaltener Tag nach NVDA-Q3 (primaer geschlagen, Kursreaktion medial verpufft). Ledger seq10, keine Trades. Fremdvoten unveraendert blockiert, keine neue Anfrage/Reparatur. |
+| Stand | 29.11.2026, Check18:30: Snapshot99 vom17:45:13CET, sechs Kurse stale (Freitagsschluss), BTC live. VVSM73,31 weiter unter82,08; offene Pflichtberatung Runde7 fortgesetzt. Erholungswoche +2,48% gegen22.11. Ledger seq10, keine Trades. Fremdvoten unveraendert blockiert, keine neue Anfrage/Reparatur. |
 
 
 ## Positionen
@@ -91,10 +91,12 @@ Start: 08.10.2026, 10.000,00 EUR Cash. Gebühr 0,3 % pro Trade. Kurse: siehe REA
 |2026-11-25|2.327,05|6.476,91|8.803,96|Snapshot 16:45:13UTC, alle live. Neuer Tiefststand -11,96%, -2,09% vs Di. NEU: ENR111,72 <=113,70 (-21,63% seit Kauf), Pflichtberatung jetzt auch fuer ENR; VVSM66,52 (-35,36%) weiter <=82,08. Kein >8%-Trigger. Medial: KI-Ausverkauf + US-Zolldrohungen, ENR -12% in 2 Tagen. Cash26,43%,Drift17,52%. Beide Fremdvoten blockiert, keine Trades. Details auswertung/2026-11-25.md.|
 |2026-11-26|2.327,05|6.696,78|9.023,83|Snapshot93 16:45:11UTC, MSFT/GOOGL stale (US-Schluss25.11.), uebrige fuenf live. Erholung +2,50% vs Di, Gesamt -9,76%. VVSM71,33 (+7,23% Tag, -30,69% seit Kauf) weiter <=82,08, Pflichtberatung Runde7 fortgesetzt; ENR117,46 wieder >113,70 (Schwellenbruch nach einem Tag beendet, Abstand3,3%). Kein >8%-Trigger (groesste Bewegung VVSM +7,23%). Medial (unbestaetigt): Tech-Erholung, Infineon/ENR deutlich hoeher. Cash25,79%,Drift16,62%. Beide Fremdvoten blockiert, keine Trades. Details auswertung/2026-11-26.md.|
 |2026-11-27|2.327,05|6.775,59|9.102,64|Snapshot95 16:45:13UTC, alle sieben live. Zweiter Erholungstag +0,87% vs Do, Gesamt -8,97%. VVSM73,07 (+2,44% Tag, -29,00% seit Kauf) weiter <=82,08, Pflichtberatung Runde7 fortgesetzt; ENR119,78 >113,70 (Abstand5,3%). Kein >8%-Trigger (groesste Bewegung IS3N +2,51%). Medial (unbestaetigt): KI-Erholung zieht DAX weiter hoch, ruhiger Black Friday. Cash25,56%,Drift16,66%. Beide Fremdvoten blockiert, keine Trades. Details auswertung/2026-11-27.md.|
+|2026-11-29|2.327,05|6.785,15|9.112,20|Snapshot99 16:45:13UTC, sechs Kurse stale (Fr-Schluss), BTC live. Erholungswoche +2,48% vs 22.11., Gesamt -8,88%. VVSM73,31 (-28,76% seit Kauf) weiter <=82,08, Pflichtberatung Runde7 fortgesetzt; ENR119,18 >113,70 (Abstand4,8%). Kein >8%-Trigger. Medial (unbestaetigt): Erholungswoche, Dow beste Woche seit2022, ASML erholt, ENR 164Mrd Auftragsbestand. Cash25,54%,Drift16,55%. Beide Fremdvoten blockiert, keine Trades. Details auswertung/2026-11-29.md.|
 
 ## Darstellungsabgleich 06.11.2026
 
 Mit ledger/ledger.jsonl seq1-10 und Snapshot56 abgeglichen: 9 Kaufbuchungen ergeben 7 gehaltene Titel. Summe Kurswerte7.650,00 EUR, Gebuehren22,95 EUR, Cash2.327,05 EUR. Cash plus Kaufkurswerte ohne Gebuehren =9.977,05 EUR. Die bisherigen Stand-Angaben9 Positionen,7.700,00 und10.027,05 waren Darstellungs-/Rechenfehler. Historischer Kaufkurswert09.10. auf7.250,00 korrigiert (damals7 Kaeufe,21,75 EUR Gebuehren); dessen Gesamt9.978,25 war bereits richtig. Einzelkaeufe, Stueckzahlen, Ledger, Regeln und Marktwerte unveraendert.
+
 
 
 
